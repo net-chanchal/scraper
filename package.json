@@ -1,0 +1,26 @@
+{
+  "name": "tiktok-scraper-with-scale",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "worker:sync": "node src/workers/proxySyncWorker.js",
+    "worker:warmup": "node src/workers/warmupWorker.js",
+    "worker:scraper": "node src/workers/scraperWorker.js",
+    "worker:cooldown": "node src/workers/cooldownWorker.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "bullmq": "^5.41.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.5.0",
+    "mysql2": "^3.12.0",
+    "uuid": "^11.1.0"
+  }
+}
